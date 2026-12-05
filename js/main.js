@@ -228,6 +228,21 @@
     fitMail();
   }
 
+  /* Vídeos de tarjeta: se reproducen en bucle solo cuando se ven; clic = pantalla completa */
+  $$(".autoplay-video").forEach(v => {
+    if (reduce) { v.controls = true; v.preload = "metadata"; }
+    else {
+      new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+        else v.pause();
+      }, { threshold: 0.25 }).observe(v);
+    }
+    v.addEventListener("click", () => {
+      if (v.requestFullscreen) v.requestFullscreen().catch(() => {});
+      else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+    });
+  });
+
   /* Foco que sigue al ratón en las tarjetas de "qué hago" */
   $$(".pillar").forEach(p => p.addEventListener("pointermove", e => {
     const r = p.getBoundingClientRect();
