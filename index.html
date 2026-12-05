@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aiman Benali · Software, IA y electrónica</title>
+  <meta name="description" content="Aiman Benali, ingeniero de software full stack. Software industrial, visión artificial, IA y robótica. Barcelona.">
+  <meta property="og:title" content="Aiman Benali · Software, IA y electrónica">
+  <meta property="og:description" content="Ingeniero de software full stack: software industrial, IA, visión artificial y robótica.">
+  <meta property="og:image" content="assets/img/aiman.png">
+  <meta name="theme-color" content="#06150f">
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="nav" aria-label="Principal">
+    <a class="nav-logo" href="#top">AB<span class="nav-dot"></span></a>
+    <div class="nav-links">
+      <a href="#hago">Qué hago</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#stack">Stack</a>
+    </div>
+    <a class="nav-cta" href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <canvas class="pcb" id="pcb" aria-hidden="true"></canvas>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="kicker mono"><span class="led"></span>Barcelona · Software Engineer</p>
+        <h1 class="name" aria-label="Aiman Benali">
+          <span class="scramble" data-text="Aiman">Aiman</span>
+          <span class="scramble outline" data-text="Benali">Benali</span>
+        </h1>
+        <p class="lede">Escribo el software que prueba, traza y mueve una fábrica. Y le enseño a ver: <strong>IA, visión artificial, electrónica y robótica</strong>.</p>
+        <div class="hero-actions">
+          <a class="btn btn-copper" href="mailto:benalaiman@gmail.com">Escríbeme</a>
+          <a class="btn btn-ghost" href="#proyectos">Ver proyectos</a>
+        </div>
+        <ul class="hero-social">
+          <li><a href="https://www.linkedin.com/in/aiman-benali-kharkhour-46b39a208/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/benalaiman3002" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+
+      <figure class="vision" id="vision">
+        <div class="vision-frame">
+          <img src="assets/img/aiman.png" alt="Aiman Benali" width="560" height="680">
+          <div class="scanline"></div>
+          <div class="det det-person" style="--x:2%;--y:1%;--w:96%;--h:98%" data-delay="0">
+            <span class="det-label mono">persona <b>0.99</b></span>
+          </div>
+          <div class="det det-face" style="--x:31%;--y:2%;--w:43%;--h:45%" data-delay="1">
+            <span class="det-label mono">cara <b>0.97</b></span>
+          </div>
+          <div class="det det-watch" style="--x:29%;--y:72%;--w:17%;--h:12%" data-delay="2">
+            <span class="det-label mono">reloj <b>0.91</b></span>
+          </div>
+          <svg class="landmarks" viewBox="0 0 560 680" aria-hidden="true">
+            <polyline points="222,168 270,222 322,166" />
+            <polyline points="240,250 276,256 312,248" />
+            <polyline points="270,222 276,256 282,300" />
+            <circle cx="222" cy="168" r="4" /><circle cx="322" cy="166" r="4" />
+            <circle cx="270" cy="222" r="4" /><circle cx="240" cy="250" r="4" />
+            <circle cx="312" cy="248" r="4" /><circle cx="282" cy="300" r="4" />
+            <circle cx="276" cy="256" r="3" />
+          </svg>
+        </div>
+        <figcaption class="vision-hud mono">
+          <span>model: aiman-v4</span><span id="fps">30 fps</span><span>3 objetos</span>
+        </figcaption>
+      </figure>
+    </div>
+    <a class="scroll-hint mono" href="#hago">scroll</a>
+  </header>
+
+  <main>
+    <!-- QUÉ HAGO -->
+    <section class="section" id="hago">
+      <div class="wrap">
+        <h2 class="h2">Tres mundos, <br>un mismo código</h2>
+        <div class="pillars">
+          <article class="pillar reveal">
+            <svg class="pillar-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="3"/><rect x="18" y="18" width="12" height="12"/><path d="M16 4v6M24 4v6M32 4v6M16 38v6M24 38v6M32 38v6M4 16h6M4 24h6M4 32h6M38 16h6M38 24h6M38 32h6"/></svg>
+            <h3>Software industrial</h3>
+            <p>MES, software de test y trazabilidad para las líneas que fabrican equipos electrónicos. C#, TypeScript, Vue.js y SQL en producción real.</p>
+          </article>
+          <article class="pillar reveal">
+            <svg class="pillar-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24s7-13 20-13 20 13 20 13-7 13-20 13S4 24 4 24z"/><circle cx="24" cy="24" r="7"/><path d="M4 6h8M4 6v8M44 6h-8M44 6v8M4 42h8M4 42v-8M44 42h-8M44 42v-8"/></svg>
+            <h3>IA y visión artificial</h3>
+            <p>Detección de objetos, control del ordenador con la cámara y asistentes con RAG y agentes. La IA también es mi herramienta diaria de desarrollo.</p>
+          </article>
+          <article class="pillar reveal">
+            <svg class="pillar-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 44h20M10 44v-4h12v4M16 40V28l12-14 12 8"/><circle cx="16" cy="28" r="3.5"/><circle cx="28" cy="14" r="3.5"/><path d="M40 22l2-8M40 22l7 3"/></svg>
+            <h3>Electrónica y robótica</h3>
+            <p>IoT, sistemas embebidos, puesta en marcha de equipos y un brazo robótico con ROS 2 y Arduino que obedece a la voz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section section-alt" id="experiencia">
+      <div class="wrap">
+        <h2 class="h2">Experiencia</h2>
+        <ol class="trace" id="trace">
+          <span class="trace-fill" aria-hidden="true"></span>
+          <li class="node reveal">
+            <p class="node-date mono">Producto propio · en curso</p>
+            <h3>Fundador y desarrollador · Encina CRM</h3>
+            <p class="node-org">SaaS multiempresa para despachos, asesorías y equipos pequeños</p>
+            <p>Diseño, desarrollo y despliegue de un CRM completo, pensado para usuarios sin formación técnica: clientes, proyectos, tareas, cobros, documentos, informes y mensajería interna en una sola herramienta.</p>
+            <p class="mobile-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span><b>Adaptado a móvil:</b> se usa desde el navegador del teléfono, sin instalar ninguna aplicación.</span></p>
+            <p class="chips mono"><span>Vue.js</span><span>PostgreSQL</span><span>Supabase</span><span>Multiempresa</span><span>Responsive</span></p>
+            <p class="node-link"><a href="https://benalaiman3002.github.io/Encina/" target="_blank" rel="noopener">Ver la web de Encina →</a> · <a href="#encina">Ver la demo en vídeo</a></p>
+          </li>
+          <li class="node reveal">
+            <p class="node-date mono">Feb. 2024 — hoy</p>
+            <h3>Software Engineer · Full Stack</h3>
+            <p class="node-org">Dezac · Ingeniería de Procesos · Viladecavalls</p>
+            <p>Uno de los dos desarrolladores que dan servicio a cuatro fábricas del grupo: Dezac, Zurc, Intercap y Circontrol.</p>
+            <div class="highlights">
+              <div class="hl"><h4>Lynx</h4><p>Nuevo software de test en C# con programación por bloques que genera código C# por debajo.</p></div>
+              <div class="hl"><h4>CMES Manager</h4><p>MES de fábrica en TypeScript, Vue.js y C#: trazabilidad, registro de matrículas y más.</p></div>
+              <div class="hl"><h4>2 → 1 pantallas</h4><p>Rediseño del puesto de producción para lanzar los tests desde una sola interfaz.</p></div>
+              <div class="hl"><h4>Hardware</h4><p>IoT, APIs, recuperación de embebidos Variscite y puesta en marcha del QNA600 y el RGRN LC.</p></div>
+            </div>
+            <p class="node-more">Además: procedimientos SQL extensos, Python y Visual Basic en equipos de planta, formaciones en las fábricas y un sistema pick-to-light en curso.</p>
+          </li>
+          <li class="node reveal">
+            <p class="node-date mono">Jul. 2022 — oct. 2023</p>
+            <h3>Programador Full Stack</h3>
+            <p class="node-org">iXnet IT Solutions · Remoto</p>
+            <p>Software de gestión de campas del Puerto de Barcelona: control de los vehículos que entran y salen. Clientes principales: SETRAM y Heavy Movement.</p>
+            <p class="chips mono"><span>C#</span><span>Angular</span><span>SQL Server</span></p>
+          </li>
+          <li class="node reveal">
+            <p class="node-date mono">Proyectos puntuales</p>
+            <h3>Desarrollo web freelance</h3>
+            <p>Webs para que pequeños negocios y profesionales promocionen sus servicios, como <a href="https://gabrielrusso.es" target="_blank" rel="noopener">gabrielrusso.es</a>.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="wrap">
+        <h2 class="h2">Proyectos</h2>
+
+        <article class="feature feature-encina reveal" id="encina">
+          <div class="feature-stage feature-video">
+            <video controls playsinline preload="metadata" poster="assets/img/encina-poster.jpg" aria-label="Vídeo de demostración de Encina CRM">
+              <source src="assets/video/encina-demo.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="feature-copy">
+            <p class="tag-status mono"><span class="led"></span>Producto propio · en curso</p>
+            <h3>Encina, CRM para despachos</h3>
+            <p>Clientes, expedientes, tareas y cobros en un solo sitio, para despachos, asesorías y equipos pequeños. Multiempresa, con cuatro niveles de permiso, verificación en dos pasos, buscador general e informes exportables en PDF.</p>
+            <p class="mobile-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span><b>Adaptado a móvil:</b> toda la aplicación funciona desde el navegador del teléfono, sin instalar nada.</span></p>
+            <p class="chips mono"><span>Vue.js</span><span>PostgreSQL</span><span>Supabase</span><span>Responsive</span></p>
+            <div class="feature-actions">
+              <a class="btn btn-copper" href="https://benalaiman3002.github.io/Encina/" target="_blank" rel="noopener">Ver Encina</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-stage">
+            <canvas id="arm" aria-label="Simulación interactiva de un brazo robótico que sigue el puntero"></canvas>
+            <p class="stage-hint mono">mueve el ratón · clic para cerrar la pinza</p>
+          </div>
+          <div class="feature-copy">
+            <p class="tag-status mono"><span class="led"></span>En curso</p>
+            <h3>Brazo robótico controlado por voz</h3>
+            <p>Montaje y programación de un brazo robótico con ROS 2 y Arduino, controlado desde un Amazon Echo Dot. La simulación de al lado resuelve la cinemática inversa en tiempo real, como hace el brazo de verdad.</p>
+            <p class="chips mono"><span>ROS 2</span><span>Arduino</span><span>Alexa</span><span>Cinemática inversa</span></p>
+          </div>
+        </article>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-visual card-rag" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <h3>Asistente experto con IA generativa</h3>
+            <p>Asistente sobre la normativa española de tráfico con Gemini, RAG sobre ChromaDB y un agente en LangGraph con memoria.</p>
+            <p class="chips mono"><span>Gemini</span><span>RAG</span><span>LangGraph</span></p>
+          </article>
+          <article class="card reveal">
+            <div class="card-visual card-hand" aria-hidden="true">
+              <svg viewBox="0 0 120 80"><polyline points="60,70 50,48 42,22"/><polyline points="60,70 60,44 60,14"/><polyline points="60,70 70,46 78,20"/><polyline points="60,70 80,54 94,38"/><polyline points="60,70 40,58 28,48"/><circle cx="60" cy="70" r="3"/><circle cx="42" cy="22" r="3"/><circle cx="60" cy="14" r="3"/><circle cx="78" cy="20" r="3"/><circle cx="94" cy="38" r="3"/><circle cx="28" cy="48" r="3"/></svg>
+            </div>
+            <h3>Ordenador sin ratón ni teclado</h3>
+            <p>Control del PC con los movimientos que detecta la cámara.</p>
+            <p class="chips mono"><span>Python 3.11</span><span>Visión artificial</span></p>
+          </article>
+          <article class="card reveal">
+            <div class="card-visual card-detect" aria-hidden="true">
+              <i style="--x:8%;--y:18%;--w:36%;--h:60%"><b>taza 0.94</b></i>
+              <i style="--x:52%;--y:28%;--w:40%;--h:50%"><b>móvil 0.88</b></i>
+            </div>
+            <h3>Detección de objetos</h3>
+            <p>Identificación de objetos en tiempo real con su grado de certeza.</p>
+            <p class="chips mono"><span>Python 3.11</span><span>Visión artificial</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK Y FORMACIÓN -->
+    <section class="section section-alt" id="stack">
+      <div class="wrap two-col">
+        <div>
+          <h2 class="h2">Stack</h2>
+          <dl class="stack">
+            <div><dt>Backend</dt><dd>C# · .NET · Python · Visual Basic</dd></div>
+            <div><dt>Frontend</dt><dd>TypeScript · Vue.js · Angular</dd></div>
+            <div><dt>Datos</dt><dd>SQL Server · PostgreSQL · Supabase · procedimientos almacenados</dd></div>
+            <div><dt>Industria</dt><dd>MES · test · trazabilidad · IoT · embebidos</dd></div>
+            <div><dt>IA</dt><dd>LLMs · RAG · LangGraph · ChromaDB · visión</dd></div>
+            <div><dt>Robótica</dt><dd>ROS 2 · Arduino</dd></div>
+            <div><dt>Día a día</dt><dd>Git · Claude · Codex · ChatGPT</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2 class="h2">Formación</h2>
+          <ul class="edu">
+            <li><b>Grado en Ingeniería Informática</b><span>UOC · en curso</span></li>
+            <li><b>Máster de FP en IA y Big Data</b><span>Institut Bernat el Ferrer · 2023–2024</span></li>
+            <li><b>CFGS Desarrollo de Aplicaciones Multiplataforma</b><span>Institut Nicolau Copèrnic · 2021–2023</span></li>
+            <li><b>CFGM Sistemas Microinformáticos y Redes</b><span>Institut Nicolau Copèrnic · 2019–2021</span></li>
+          </ul>
+          <h3 class="h3">Idiomas</h3>
+          <p class="langs">Castellano y catalán nativos · Inglés alto · Darija fluido</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTO -->
+  <footer class="contact" id="contacto">
+    <div class="wrap">
+      <p class="mono contact-kicker">¿Tienes un proyecto o una vacante?</p>
+      <a class="contact-mail" href="mailto:benalaiman@gmail.com">benalaiman@gmail.com</a>
+      <p class="contact-meta">+34 608 81 85 68 · Artés, Barcelona ·
+        <a href="https://www.linkedin.com/in/aiman-benali-kharkhour-46b39a208/" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a href="https://github.com/benalaiman3002" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
